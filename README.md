@@ -2,6 +2,16 @@
 
 KFFMedia adds artwork, game notes and a SID jukebox to the Kung Fu Flash 2 browser. Highlight a game to show its companion files on a Commodore 128 VDC monitor, or use the VIC-II screen to browse Koala pictures and text. The menu theme can keep playing as you change folders.
 
+## KFFMedia running on real hardware
+
+KFFMedia running on a real Commodore 128 NTSC with Kung Fu Flash 2, using the VDC 80-column display for multimedia previews.
+
+![KFFMedia on Commodore 128](KFFMedia_C128.jpg)
+
+
+
+https://github.com/user-attachments/assets/56b1fd05-72c7-4ac5-806f-cf8d5d5e2e22
+
 **v0.9.0-beta** packages the MD128 2.08 firmware with the POC9F1 launcher fix. The maintainer tested this build on a real NTSC Commodore 128 with a Kung Fu Flash 2. The update filename retains the POC9F label.
 
 ## Install on an existing Kung Fu Flash 2
